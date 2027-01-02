@@ -285,6 +285,14 @@ const SYSTEM_PATHS = [
   'plugin-audit.mjs',
   'validate-plugin-registry.mjs',
   'config/plugins.example.yml',
+  'AUTOPILOT.md',
+  'modes/autopilot.md',
+  'autopilot/README.md',
+  'autopilot/profile.example.json',
+  'autopilot/examples/',
+  'autopilot/src/',
+  'autopilot/test/',
+  'autopilot/.gitignore',
 ];
 
 const BOOTSTRAP_PATHS = [
@@ -338,6 +346,10 @@ const USER_PATHS = [
   'plugins.lock',
   '.claude/settings.json',
   '.claude/hooks/',
+  'autopilot/profile.local.json',
+  'autopilot/resumes/',
+  'autopilot/state/',
+  'autopilot/browser-profile/',
 ];
 
 function parseVersionFile(raw) {
