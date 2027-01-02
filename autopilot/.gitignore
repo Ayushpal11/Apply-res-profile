@@ -1,0 +1,5 @@
+# Private, per-user runtime state — never commit.
+profile.local.json
+resumes/
+state/
+browser-profile/

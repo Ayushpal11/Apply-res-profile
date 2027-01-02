@@ -1,6 +1,7 @@
 import { writeFileSync, existsSync } from 'fs';
 import { execSync } from 'child_process';
 import path from 'path';
+import { homedir } from 'os';
 
 const candidate = {
   name: "Ayush Pal",
@@ -197,7 +198,7 @@ jobsData.forEach(job => {
   try {
     execSync(`node generate-pdf.mjs ${htmlPath} ${pdfPath} --format=a4 --report=${job.reportNum} --allow-reorder`, { stdio: 'inherit' });
     // Copy to Downloads
-    const copyDst = `C:/Users/ayush/Downloads/cv-ayush-pal-${job.company}.pdf`;
+    const copyDst = path.join(homedir(), 'Downloads', `cv-ayush-pal-${job.company}.pdf`);
     const fs = await import('fs');
     fs.copyFileSync(pdfPath, copyDst);
     console.log(`Copied PDF to Downloads: ${copyDst}`);
