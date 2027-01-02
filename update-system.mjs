@@ -293,6 +293,9 @@ const SYSTEM_PATHS = [
   'autopilot/src/',
   'autopilot/test/',
   'autopilot/.gitignore',
+  'autopilot/VERSION',
+  'autopilot/CHANGELOG.md',
+  'autopilot/RELEASING.md',
 ];
 
 const BOOTSTRAP_PATHS = [
